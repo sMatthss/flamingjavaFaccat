@@ -15,6 +15,5 @@ public class Antecessor {
 
         System.out.println("O antecessor de: " + numero + " é " + antecessor);
 
-
     }
 }
