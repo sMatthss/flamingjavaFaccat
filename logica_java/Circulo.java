@@ -1,9 +1,10 @@
+package logica_java;
 import java.util.Scanner;
 
 public class Circulo {
     public static void main(String[] args) {
         
-        Scanner scanner = new Scanner(System.in);
+        Scanner sc = new Scanner(System.in);
 
         double r, pi, area;
 
@@ -11,12 +12,12 @@ public class Circulo {
 
         System.out.println("Descobrir a area de um Circulo");
         System.out.print("Digite o raio de um circulo: ");
-        r = scanner.nextDouble();
+        r = sc.nextDouble();
 
         area = pi * (r * r);
 
         System.out.println("A area do circulo é: "+area+"cm²");
 
-
+        sc.close();
     }
 }
