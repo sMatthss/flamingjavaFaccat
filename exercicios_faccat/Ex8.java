@@ -18,16 +18,16 @@ public class Ex8 {
 
         votosTotais = votosBrancos + votosNulos + votosValidos;
 
-        percentualBrancos = (votosBrancos * 100) / votosTotais;
-        percentualNulos = (votosNulos * 100) / votosTotais;
-        percentualValidos = (votosValidos * 100) / votosTotais;
+        percentualBrancos = (votosBrancos / votosTotais) * 100;
+        percentualNulos = (votosNulos / votosTotais) * 100;
+        percentualValidos = (votosValidos / votosTotais) * 100;
 
         System.out.println("O número total de eleitores é: "+votosTotais);
         System.out.println("Percentual votos brancos: "+percentualBrancos+"%");
         System.out.println("Percentual votos nulos: "+percentualNulos+"%");
         System.out.println("Percentual votos validos: "+percentualValidos+"%");
+       
         sc.close();
-
     }
 }
 
